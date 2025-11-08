@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Diri - Sandi Kurniawan</title>
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #0bcaca;
+      color: #030303;
+      margin: 0;
+      padding: 0;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0864c7, #06f3f3);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    nav {
+      background: white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      padding: 10px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      color: #00ffdd;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #00C9A7;
+    }
+
+    section {
+      background: white;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 900px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #007BFF;
+    }
+
+    .galeri {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .galeri img {
+      width: 250px;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+
+    .galeri img:hover {
+      transform: scale(1.05);
+    }
+
+    .map-container {
+      overflow: hidden;
+      border-radius: 10px;
+    }
+
+    footer {
+      text-align: center;
+      background: #007BFF;
+      color: white;
+      padding: 15px;
+      margin-top: 40px;
+    }
+
+    /* Tombol mode gelap */
+    #darkModeToggle {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #007BFF;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 50px;
+      cursor: pointer;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+      transition: background 0.3s;
+    }
+
+    #darkModeToggle:hover {
+      background: #0056b3;
+    }
+
+    /* Mode gelap */
+    body.dark {
+      background: #1e1e1e;
+      color: #f0f0f0;
+    }
+
+    body.dark section {
+      background: #2b2b2b;
+      color: #f0f0f0;
+    }
+
+    body.dark nav {
+      background: #2b2b2b;
+    }
+
+    body.dark footer {
+      background: #00C9A7;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Halo, Saya Sandi Kurniawan 👋</h1>
+    <p>Mahasiswa</p>
+  </header>
+
+  <nav>
+    <a href="#tentang">Tentang</a>
+    <a href="#Foto">Foto</a>
+    <a href="#video">Video</a>
+    <a href="Lokasi">Lokasi</a>
+  </nav>
+
+  <section id="tentang">
+    <h2>🧍 Tentang Saya</h2>
+    <p>
+      Saya adalah seseorang yang senang belajar hal baru terutama di bidang teknologi
+      dan pengembangan web. Saya percaya bahwa setiap baris kode bisa membawa dampak besar.
+    </p>
+  </section>
+
+  <section id="foto">
+    <h2>📸 Kegiatan Saya</h2>
+    <div class="galeri">
+      <img src="img/sann.jpg" alt="Kegiatan 1">
+      <img src="img/silat.jpg" alt="Kegiatan 2">
+      <img src="img/sandi.jpg"alt=Kegiatan+3" alt="Kegiatan 3">
+    </div>
+  </section>
+
+  <section id="video">
+    <h2>🎥 Dokumentasi Project</h2>
+    <video controls width="100%">
+      <source src="vid/project.mp4" type="video/mp4">
+      Browser kamu tidak mendukung video.
+    </video>
+    <p style="text-align:center; font-size:14px;"> Chanel Youtube : Sanndy NiH <code>https://youtu.be/RJ9eWtF7QLc?si=fPWpgyh61XrfObR1</code>)</p>
+  </section>
+
+  <section id="maps">
+    <h2>📍 Lokasi Rumah</h2>
+    <p>Sukahati https://share.google/4a24MnLOPUwaqcPU5</p>
+    <div class="map-container">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.3572408996087!2d106.85101267499244!3d-6.346342062060956!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69e91f1b1c3b5b%3A0x8d2d5d9fda7de19b!2sSukahati%2C%20Cibinong%2C%20Bogor%2C%20Jawa%20Barat!5e0!3m2!1sid!2sid!4v1731080000000!5m2!1sid!2sid
+        width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Sandi Kurniawan | Dibuat melalui riset HTML dan CSS</p>
+  </footer>
+
+  </script>
+
+</body>
+</html>
